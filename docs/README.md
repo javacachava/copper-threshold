@@ -10,7 +10,7 @@ Este índice sigue el esquema de [Diátaxis](https://diataxis.fr/): explicación
 
 ## Decisiones de arquitectura (ADR)
 
-- [ADR 001 · demo sin proveedor de identidad](adr/0001-datos-locales.md)
+- [ADR 0001 · demo sin proveedor de identidad](adr/0001-datos-locales.md)
 - [ADR 0002: Keycloak como proveedor de identidad, con TOTP y passkeys](adr/0002-keycloak-como-proveedor-de-identidad.md)
 - [ADR 0003: BFF con PKCE y sesión HttpOnly, y política de revocación](adr/0003-bff-pkce-y-revocacion-de-sesion.md)
 - [ADR 0004: Autorización por objeto con denegación por defecto y auditoría de solo agregar](adr/0004-autorizacion-por-objeto-y-auditoria.md)
